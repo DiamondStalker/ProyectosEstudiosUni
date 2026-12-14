@@ -4,3 +4,6 @@
 *.pdb
 *.idb
 .vscode
+
+#Java
+/out

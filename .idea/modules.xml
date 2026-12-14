@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/JavaUni/TercerSemestre/Retos/Retos.iml" filepath="$PROJECT_DIR$/JavaUni/TercerSemestre/Retos/Retos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JavaUni/TercerSemestre/bases/bases.iml" filepath="$PROJECT_DIR$/JavaUni/TercerSemestre/bases/bases.iml" />
+      <module fileurl="file://$PROJECT_DIR$/JavaUni/TercerSemestre/practicar/practicar.iml" filepath="$PROJECT_DIR$/JavaUni/TercerSemestre/practicar/practicar.iml" />
+    </modules>
+  </component>
+</project>
